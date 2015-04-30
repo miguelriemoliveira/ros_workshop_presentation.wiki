@@ -16,3 +16,5 @@ The first thing we need to do is create a repository in bitbucket
 # Creating a ros package inside the repository
 
     cd rws2015_<your name>
+    catkin_create_pkg player_<your name> roscpp rospy
+
