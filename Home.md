@@ -19,4 +19,5 @@ The first thing we need to do is create a repository in bitbucket
     catkin_create_pkg player_<your name> roscpp rospy
 
 # Adding the source code of the node
-Copy the publisher tutorial from http://wiki.ros.org/ROS/Tutorials/WritingPublisherSubscriber%28c%2B%2B%29
+Copy the subscriber tutorial from http://wiki.ros.org/ROS/Tutorials/WritingPublisherSubscriber%28c%2B%2B%29
+
