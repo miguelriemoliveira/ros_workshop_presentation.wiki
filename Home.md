@@ -13,8 +13,10 @@ The first thing we need to do is create a repository in bitbucket
 2. Create a repository named rws2015_<your name>
 3. Clone the repository in a folder in your catkin_ws/src
 
-# Creating a ros package inside the repository
+# Creating a player ros package inside the repository
 
     cd rws2015_<your name>
     catkin_create_pkg player_<your name> roscpp rospy
 
+# Adding the source code of the node
+Copy the publisher tutorial from http://wiki.ros.org/ROS/Tutorials/WritingPublisherSubscriber%28c%2B%2B%29
