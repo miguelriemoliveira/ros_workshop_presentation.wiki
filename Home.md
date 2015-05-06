@@ -21,3 +21,4 @@ The first thing we need to do is create a repository in bitbucket
 # Adding the source code of the node
 Copy the subscriber tutorial from http://wiki.ros.org/ROS/Tutorials/WritingPublisherSubscriber%28c%2B%2B%29
 
+And implement a subscriber node.
