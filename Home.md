@@ -22,3 +22,9 @@ The first thing we need to do is create a repository in bitbucket
 Copy the subscriber tutorial from http://wiki.ros.org/ROS/Tutorials/WritingPublisherSubscriber%28c%2B%2B%29
 
 And implement a subscriber node.
+
+#Changing the CMakeLists.txt
+
+    cmake_minimum_required(VERSION 2.8.3)
+    project(catkin_workspace)
+    include(/opt/ros/indigo/share/catkin/cmake/toplevel.cmake)
