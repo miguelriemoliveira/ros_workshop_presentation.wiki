@@ -27,6 +27,7 @@ Should change the CMakeLists.txt to create a player_fferreira_node. Check player
 #lmelo
 
 https://ee12103@bitbucket.org/ee12103/rws2015_lmelo
+    
     hg clone https://mikemriem@bitbucket.org/LMelo7/rws2015_lmelo     
 
 The repository has no ros package. Only the test.txt is there. 
