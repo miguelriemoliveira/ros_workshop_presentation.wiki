@@ -33,3 +33,17 @@ https://ee12103@bitbucket.org/ee12103/rws2015_lmelo
 The repository has no ros package. Only the test.txt is there. 
 Must add the other files in tortoise.
 
+#dsousa
+https://bitbucket.org/daviddesousa/rws2015_ddsousa
+
+    hg clone https://mikemriem@bitbucket.org/daviddesousa/rws2015_ddsousa   
+
+Compilation error:
+
+[100%] Built target rws2015_msgs_generate_messages
+/home/mike/catkin_ws/src/rws2015/rws2015_ddsousa/player_ddsousa/src/main.cpp:7:1: error: ‘Animal_animal_msgs’ in namespace ‘rws2015_msgs’ does not name a type
+ rws2015_msgs::Animal_animal_msgs;
+
+Cannot have a executable called main. It will conflict with other players which also have a main.
+Should change the CMakeLists.txt to create a player_fferreira_node. Check player_moliveira for an example.
+
